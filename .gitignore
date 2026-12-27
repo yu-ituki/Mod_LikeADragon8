@@ -1,0 +1,21 @@
+# Build outputs
+*.asi
+*.dll
+*.obj
+*.exp
+*.lib
+*.pdb
+*.ilk
+*.zip
+releases/
+
+# Runtime logs
+*.log
+
+# IDE / OS
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
